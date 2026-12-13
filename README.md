@@ -1,5 +1,60 @@
 # CareLoop — Early Warning & Closed-Loop Student Care Platform
 
+### Team 143 · ServiceNow Co-Innovation Day · Track 2
+
+**Notice earlier. Reach the right person. Close the loop.**
+
+CareLoop helps trained campus support teams notice changes across academic and
+voluntary wellbeing signals, review the reasons, and track a case through first
+contact, intervention and follow-up.
+
+[Source code](https://github.com/vamsi313/CareLoopAI) ·
+[Demo walkthrough](docs/DEMO.md) ·
+[Architecture](docs/SYSTEM_ARCHITECTURE.md) ·
+[Privacy & ethics](docs/PRIVACY_AND_ETHICS.md)
+
+**Team:** B. Yatheeswar Reddy, Pavan Polaki, Mounika Chikatla,
+Swayam Sattwik, Vamsi, Prasad Tara.
+
+## Try the demo
+
+Choose a demo role on the sign-in page, then select **Sign in**. The fictional
+password for every seeded account is `CareLoopDemo!2026`.
+
+| Explore | Account | What to look for |
+|---|---|---|
+| Governance | `admin` | Data import, rule versions, synthetic evaluation |
+| Care review | `dr.lakshmi` | Evidence, routing and response timers |
+| Mentoring | `prof.rao` | Assigned students and approved-leave context |
+| Financial support | `mr.sharma` | Fee-related cases |
+| Student experience | `s001` | Consent, mood check-in and support a friend |
+
+### Suggested walkthrough
+
+1. Sign in as a mentor and open Arjun's evidence cards.
+2. Review Sneha's approved-leave guard and Meera's non-academic signals.
+3. Switch to Financial Aid to see Rahul's reason-based routing.
+4. Log contact on a case, inspect the follow-up, and re-score.
+5. Use Admin to preview and validate the held-back W11–W12 CSV import.
+
+## Vercel deployment
+
+The root `vercel.json` builds the Vite frontend and the FastAPI entry point
+`api/index.py` under one origin. `/api/*` reaches FastAPI; other application
+routes fall back to the React entry page. Import the repository with the
+**Other** application preset and keep the root directory at `./`.
+
+The hosted configuration uses disposable SQLite in `/tmp`, automatically seeded
+with synthetic records. Data can reset on a cold start and is not shared between
+function instances. Tokens can also reset when an instance restarts. Background
+SLA scheduling and SSE are best-effort in a serverless demo. Use a persistent
+PostgreSQL database, a stable private `JWT_SECRET_KEY`, and an external scheduler
+for an enduring deployment. Never submit real student information to this demo.
+
+The lean serverless dependency list uses the engine's existing NumPy fallbacks
+when scikit-learn is unavailable. Install `backend/pyproject.toml` locally for
+the complete optional evaluation stack.
+
 > *Notice earlier. Reach the right person. Close the loop.*
 >
 > **Important Notice (Synthetic Data):** All student profiles, weekly signals, interventions, and evaluation metrics in this repository are **100% synthetic** (deterministic seed `2026`). CareLoop is an assistive triage and workflow platform for trained humans — it never diagnoses, never labels a student as depressed or unsafe, and never performs automated outreach. Crisis keyword matching is a simple safety net, **not a clinical tool**.
