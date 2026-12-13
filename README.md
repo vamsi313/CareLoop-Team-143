@@ -8,7 +8,7 @@ CareLoop helps trained campus support teams notice changes across academic and
 voluntary wellbeing signals, review the reasons, and track a case through first
 contact, intervention and follow-up.
 
-[Source code](https://github.com/vamsi313/CareLoopAI) ·
+[Source code](https://github.com/vamsi313/CareLoop-Team-143) ·
 [Demo walkthrough](docs/DEMO.md) ·
 [Architecture](docs/SYSTEM_ARCHITECTURE.md) ·
 [Privacy & ethics](docs/PRIVACY_AND_ETHICS.md)
@@ -17,6 +17,9 @@ contact, intervention and follow-up.
 Swayam Sattwik, Vamsi, Prasad Tara.
 
 ## Try the demo
+
+**Live demo:** https://careloop-team143.vercel.app
+
 
 Choose a demo role on the sign-in page, then select **Sign in**. The fictional
 password for every seeded account is `CareLoopDemo!2026`.
