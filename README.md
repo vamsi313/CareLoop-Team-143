@@ -1,5 +1,23 @@
 # CareLoop — Early Warning & Closed-Loop Student Care Platform
 
+## Test the live demo
+
+**Open:** [CareLoop — Team 143](https://careloop-team143.vercel.app)
+
+**Start here:** Username: `admin` · Password: `CareLoopDemo!2026`
+
+| Role | Username | Password |
+|---|---|---|
+| Administrator | `admin` | `CareLoopDemo!2026` |
+| Counsellor Lead | `dr.lakshmi` | `CareLoopDemo!2026` |
+| Faculty Mentor | `prof.rao` | `CareLoopDemo!2026` |
+| Financial Aid Officer | `mr.sharma` | `CareLoopDemo!2026` |
+| Hostel Warden | `ms.priya` | `CareLoopDemo!2026` |
+| Student (Arjun) | `s001` | `CareLoopDemo!2026` |
+
+Enter the credentials and click **Sign in**, or use a demo role button to
+fill them automatically. All accounts and student records are synthetic.
+
 ### Team 143 · ServiceNow Co-Innovation Day · Track 2
 
 **Notice earlier. Reach the right person. Close the loop.**
