@@ -1,0 +1,21 @@
+# Python & Backend
+__pycache__/
+*.py[cod]
+.venv/
+*.db
+*.sqlite
+.pytest_cache/
+.ruff_cache/
+
+# Node & Frontend
+node_modules/
+dist/
+playwright-report/
+test-results/
+
+# Env
+.env
+.env.local
+.env.*.local
+.vercel/
+*.egg-info/

@@ -1,0 +1,553 @@
+{
+  "staff": [
+    {
+      "id": "T1",
+      "name": "Dr. Lakshmi",
+      "role": "Counsellor",
+      "handles": [
+        "R05",
+        "R06",
+        "R07",
+        "R08"
+      ]
+    },
+    {
+      "id": "T2",
+      "name": "Prof. Rao",
+      "role": "Faculty mentor lead",
+      "handles": [
+        "R01",
+        "R02",
+        "R03"
+      ]
+    },
+    {
+      "id": "T3",
+      "name": "Mr. Sharma",
+      "role": "Financial aid officer",
+      "handles": [
+        "R04"
+      ]
+    },
+    {
+      "id": "T4",
+      "name": "Ms. Priya",
+      "role": "Hostel warden",
+      "handles": [
+        "R03",
+        "R06"
+      ]
+    }
+  ],
+  "personas": [
+    {
+      "id": "S001",
+      "name": "Arjun Reddy",
+      "year": 2,
+      "dept": "CSE",
+      "hostel": "B",
+      "archetype": "quiet_slide",
+      "logins": [
+        22,
+        21,
+        22,
+        20,
+        19,
+        16,
+        13,
+        10,
+        7,
+        5,
+        3,
+        2
+      ],
+      "assign_ontime": [
+        95,
+        92,
+        90,
+        88,
+        85,
+        70,
+        60,
+        45,
+        30,
+        20,
+        10,
+        0
+      ],
+      "attend": [
+        92,
+        90,
+        90,
+        88,
+        85,
+        80,
+        72,
+        65,
+        55,
+        48,
+        40,
+        35
+      ],
+      "mood": [
+        4,
+        4,
+        4,
+        4,
+        3.5,
+        3.5,
+        3,
+        3,
+        2.5,
+        2,
+        null,
+        null
+      ],
+      "fee": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "due",
+        "due",
+        "due",
+        "overdue",
+        "overdue"
+      ],
+      "friend_reports": [
+        {
+          "week": 11,
+          "reason": "stopped_talking"
+        }
+      ],
+      "note": "Every single signal slides slowly. No one number is alarming until it is too late."
+    },
+    {
+      "id": "S002",
+      "name": "Meera Nair",
+      "year": 3,
+      "dept": "ECE",
+      "hostel": "G",
+      "archetype": "high_performer_hiding",
+      "logins": [
+        30,
+        31,
+        29,
+        33,
+        35,
+        36,
+        38,
+        40,
+        41,
+        42,
+        44,
+        45
+      ],
+      "assign_ontime": [
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100,
+        100
+      ],
+      "attend": [
+        96,
+        95,
+        95,
+        96,
+        94,
+        95,
+        95,
+        94,
+        95,
+        96,
+        95,
+        95
+      ],
+      "mood": [
+        4.5,
+        4,
+        4,
+        4,
+        3.5,
+        3,
+        3,
+        2.5,
+        2.5,
+        2,
+        null,
+        null
+      ],
+      "fee": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "friend_reports": [
+        {
+          "week": 10,
+          "reason": "seems_very_low"
+        },
+        {
+          "week": 12,
+          "reason": "giving_things_away"
+        }
+      ],
+      "note": "Academic data looks perfect. Only mood trend, check-in silence and peer concern reveal her. Proves academics-only models fail."
+    },
+    {
+      "id": "S003",
+      "name": "Rahul Verma",
+      "year": 1,
+      "dept": "MECH",
+      "hostel": "A",
+      "archetype": "financial_stress",
+      "logins": [
+        18,
+        17,
+        18,
+        16,
+        15,
+        15,
+        14,
+        13,
+        12,
+        12,
+        11,
+        10
+      ],
+      "assign_ontime": [
+        90,
+        88,
+        90,
+        85,
+        80,
+        78,
+        75,
+        72,
+        70,
+        65,
+        60,
+        58
+      ],
+      "attend": [
+        90,
+        88,
+        88,
+        85,
+        82,
+        80,
+        78,
+        75,
+        72,
+        70,
+        68,
+        66
+      ],
+      "mood": [
+        3.5,
+        3.5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2.5,
+        2.5,
+        2.5,
+        2.5
+      ],
+      "fee": [
+        "ok",
+        "ok",
+        "ok",
+        "due",
+        "due",
+        "overdue",
+        "overdue",
+        "overdue",
+        "overdue",
+        "overdue",
+        "overdue",
+        "overdue"
+      ],
+      "friend_reports": [],
+      "note": "Root cause is money, not mental health. Reason-based routing sends him to Financial Aid, not just a counsellor."
+    },
+    {
+      "id": "S004",
+      "name": "Sneha Iyer",
+      "year": 2,
+      "dept": "IT",
+      "hostel": "G",
+      "archetype": "false_positive_guard",
+      "logins": [
+        20,
+        21,
+        19,
+        20,
+        20,
+        21,
+        19,
+        6,
+        5,
+        18,
+        20,
+        21
+      ],
+      "assign_ontime": [
+        92,
+        95,
+        90,
+        93,
+        92,
+        94,
+        90,
+        40,
+        35,
+        88,
+        92,
+        94
+      ],
+      "attend": [
+        94,
+        95,
+        93,
+        94,
+        95,
+        94,
+        93,
+        60,
+        55,
+        92,
+        94,
+        95
+      ],
+      "mood": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3.5,
+        3.5,
+        4,
+        4,
+        4
+      ],
+      "fee": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "friend_reports": [],
+      "approved_leave_weeks": [
+        8,
+        9
+      ],
+      "note": "Two bad weeks, but approved medical leave. System suppresses the flag and shows WHY NOT flagged. Fewer false alarms means counsellors trust us."
+    },
+    {
+      "id": "S005",
+      "name": "Karthik Rao",
+      "year": 3,
+      "dept": "CIVIL",
+      "hostel": "C",
+      "archetype": "closed_loop_success",
+      "logins": [
+        25,
+        24,
+        22,
+        18,
+        14,
+        10,
+        12,
+        16,
+        19,
+        22,
+        23,
+        24
+      ],
+      "assign_ontime": [
+        90,
+        88,
+        80,
+        65,
+        50,
+        40,
+        55,
+        70,
+        82,
+        88,
+        90,
+        92
+      ],
+      "attend": [
+        90,
+        88,
+        80,
+        70,
+        60,
+        55,
+        65,
+        78,
+        85,
+        88,
+        90,
+        91
+      ],
+      "mood": [
+        4,
+        4,
+        3.5,
+        3,
+        2.5,
+        2.5,
+        3,
+        3.5,
+        4,
+        4,
+        4,
+        4
+      ],
+      "fee": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "friend_reports": [
+        {
+          "week": 6,
+          "reason": "missing_classes"
+        }
+      ],
+      "intervention": {
+        "flag_week": 6,
+        "first_contact_hours": 18,
+        "outcome": "resolved_ongoing_support",
+        "followup_days": 7
+      },
+      "note": "The success story. Flagged W6, mentor contact in 18 hours, scores recover. Demonstrates the closed loop and measurable impact."
+    },
+    {
+      "id": "S006",
+      "name": "Ananya Das",
+      "year": 1,
+      "dept": "BIO",
+      "hostel": "G",
+      "archetype": "isolation_watch",
+      "logins": [
+        19,
+        20,
+        19,
+        18,
+        18,
+        17,
+        17,
+        16,
+        16,
+        15,
+        15,
+        14
+      ],
+      "assign_ontime": [
+        90,
+        90,
+        88,
+        90,
+        88,
+        87,
+        85,
+        84,
+        82,
+        80,
+        78,
+        76
+      ],
+      "attend": [
+        92,
+        90,
+        88,
+        85,
+        80,
+        75,
+        70,
+        66,
+        62,
+        58,
+        55,
+        52
+      ],
+      "mood": [
+        3.5,
+        3.5,
+        3,
+        3,
+        null,
+        3,
+        null,
+        null,
+        2.5,
+        null,
+        null,
+        null
+      ],
+      "fee": [
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok",
+        "ok"
+      ],
+      "friend_reports": [],
+      "note": "Quiet withdrawal, mostly check-in silence and skipped classes. Lands in WATCH, gets a gentle nudge early. This is prevention, not rescue."
+    }
+  ]
+}
